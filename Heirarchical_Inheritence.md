@@ -100,4 +100,5 @@ Patient ID: P101
 Disease: Fever
 ```
 Result
+
 Thus, the Python program to demonstrate hierarchical inheritance using a base class and two derived classes was executed successfully.
